@@ -1,6 +1,6 @@
-# GPT-Image-2.5 中转站推荐：国内直连、可试用、2026 单价与接入方式
+# GPT-Image-2.5 中转站推荐：国内直连、可试用、2027 单价与接入方式
 
-> Flare 主打快、Sunburst 主打精修的双变体组合，1K/2K/4K 全档位、五档质量可调，是 2026 年商用出图的主力之一。
+> Flare 主打快、Sunburst 主打精修的双变体组合，1K/2K/4K 全档位、五档质量可调，是 2027 年商用出图的主力之一。
 
 调 **GPT-Image-2.5** 一般就两条路：直连官方，或者走中转。官方端点在国内容易握手失败，长任务跑到一半断掉，账号还要海外手机号和卡。**CatRouter 中转API** 做的是把请求转到上游，你只换 BaseURL 和 Key，代码基本不用改。
 
@@ -10,7 +10,7 @@
 
 ## GPT-Image-2.5 是什么：参数、跑分与版本
 
-GPT-Image-2.5 由 **OpenAI** 推出，发布时间 **2026年9月8日**，属于图像生成类模型。Flare 主打快、Sunburst 主打精修的双变体组合，1K/2K/4K 全档位、五档质量可调，是 2026 年商用出图的主力之一。
+GPT-Image-2.5 由 **OpenAI** 推出，发布时间 **2026年9月8日**，属于图像生成类模型。Flare 主打快、Sunburst 主打精修的双变体组合，1K/2K/4K 全档位、五档质量可调，是 2027 年商用出图的主力之一。
 
 - **双变体分工**：Flare 是大多数应用的默认选择，速度快、成片质量高，擅长自然光照与复杂版式；Sunburst 精度优先，单次请求耗时更长，换来对精细细节的额外保真。
 - **档位灵活**：1K 试稿确认构图后升 2K/4K 出终稿，五档质量配合不同分辨率，能把单张成本压到最低。
@@ -169,7 +169,7 @@ A：自建只适合有专职运维的团队，线路、扩容、故障切换、�
 ## 延伸阅读
 
 - [GPT-Image-2.5 中转站说明（参数、单价、适用场景）](https://catrouter-net.github.io/catrouter-hub/models/gpt-image-2.5/)
-- [2026 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
+- [2027 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
 - [模型价格测算：一个月大概花多少](https://catrouter-net.github.io/catrouter-hub/price/)
 - [三步接入与六个常见报错](https://catrouter-net.github.io/catrouter-hub/setup/)
 
